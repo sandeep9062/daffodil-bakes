@@ -14,7 +14,7 @@ export const metadata: Metadata = {
   title:
     "Daffodil Bakery — Celebration Cakes, Sourdough & Pastries in Panchkula",
   description:
-    "Boutique bakery in Indiranagar, Panchkula. Celebration cakes, slow-fermented sourdough, pastries, cookies and donuts. Eggless options, custom cakes and same-day delivery. Baked fresh every morning since 2014.",
+    "Boutique bakery in Panchkula. Celebration cakes, slow-fermented sourdough, pastries, cookies and donuts. Eggless options, custom cakes and same-day delivery. Baked fresh every morning since 2014.",
   keywords: ["bakery ", "celebration cakes ", "sourdough"],
   authors: [{ name: "Meenakshi", url: "https://daffodilbakery.in" }],
   creator: "Daffodil Bakery",

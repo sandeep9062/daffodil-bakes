@@ -13,7 +13,7 @@ export function OrganizationSchema() {
     priceRange: "₹₹",
     address: {
       "@type": "PostalAddress",
-      streetAddress: "Shop No.2, Eco city",
+      streetAddress: "Eco City",
       addressLocality: "Panchkula",
       addressRegion: "Haryana",
       postalCode: "134109",
@@ -56,7 +56,7 @@ export function OrganizationSchema() {
     },
     sameAs: [
       "https://wa.me/919729907448?text=Hi%20Daffodil%20Bakery!%20I%27d%20like%20to%20place%20an%20order.",
-      "https://maps.google.com/?q=eco+city+Panchkula+Haryana",
+      "https://maps.google.com/?q=Eco+City,+Panchkula",
     ],
     hasMenu: "https://daffodilbakery.in/menu",
     servesCuisine: "Bakery, Patisserie, Confectionery",

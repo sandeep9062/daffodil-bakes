@@ -563,8 +563,8 @@ export const contactInfo = {
   whatsapp:
     "https://wa.me/919729907448?text=Hi%20Daffodil%20Bakery!%20I%27d%20like%20to%20place%20an%20order.",
   email: "hello@daffodilbakery.in",
-  address: "Shop No.2, Eco city, Panchkula (HR)",
-  mapsHref: "https://maps.google.com/?q=eco+city+Panchkula+Haryana",
+  address: "Eco City, Panchkula",
+  mapsHref: "https://maps.google.com/?q=Eco+City,+Panchkula",
 };
 
 export const DELIVERY_FEE = 49;
