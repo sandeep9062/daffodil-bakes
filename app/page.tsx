@@ -32,7 +32,7 @@ export const metadata: Metadata = {
     url: "https://daffodilbakery.in/",
     images: [
       {
-        url: "/ics/girl.jpg",
+        url: "/pics/girl.jpg",
         width: 1200,
         height: 630,
         alt: "Daffodil Bakery homepage — celebration cakes and fresh pastries",
@@ -53,7 +53,7 @@ export const metadata: Metadata = {
       "Daffodil Bakery — Celebration Cakes, Sourdough & Pastries in Panchkula",
     description:
       "Boutique bakery in Panchkula. Celebration cakes, slow-fermented sourdough, pastries, cookies and donuts.",
-    images: ["/images/og-homepage.jpg"],
+    images: ["/pics/girl.jpg"],
   },
   alternates: {
     canonical: "https://daffodilbakery.in/",
