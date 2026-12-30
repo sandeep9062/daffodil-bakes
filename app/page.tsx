@@ -12,7 +12,7 @@ import type { Metadata } from "next";
 
 export const metadata: Metadata = {
   title:
-    "Daffodil Bakery — Celebration Cakes, Sourdough & Pastries in Bengaluru",
+    "Daffodil Bakery — Celebration Cakes, Sourdough & Pastries in Panchkula",
   description:
     "Boutique bakery in Indiranagar, Panchkula. Celebration cakes, slow-fermented sourdough, pastries, cookies and donuts. Eggless options, custom cakes and same-day delivery. Baked fresh every morning since 2014.",
   keywords: ["bakery ", "celebration cakes ", "sourdough"],
@@ -50,7 +50,7 @@ export const metadata: Metadata = {
   twitter: {
     card: "summary_large_image",
     title:
-      "Daffodil Bakery — Celebration Cakes, Sourdough & Pastries in Bengaluru",
+      "Daffodil Bakery — Celebration Cakes, Sourdough & Pastries in Panchkula",
     description:
       "Boutique bakery in Panchkula. Celebration cakes, slow-fermented sourdough, pastries, cookies and donuts.",
     images: ["/images/og-homepage.jpg"],

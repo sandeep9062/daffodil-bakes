@@ -29,7 +29,7 @@ export function Hero() {
         >
           <span className="flex items-center gap-2 rounded-full bg-card/80 px-4 py-2 text-sm font-medium shadow-sm ring-1 ring-border">
             <Daffodil className="size-5" />
-            Indiranagar, Bengaluru · since 2014
+            Indiranagar, Panchkula · since 2014
           </span>
           <h1 className="text-5xl font-bold leading-[1.05] tracking-tight md:text-6xl lg:text-7xl">
             Baked with{' '}
@@ -41,7 +41,7 @@ export function Hero() {
           </h1>
           <p className="max-w-lg text-pretty text-lg leading-relaxed text-muted-foreground">
             Celebration cakes, slow-fermented sourdough and pastries with a hundred buttery layers — made from scratch
-            before sunrise and delivered across Bengaluru.
+            before sunrise and delivered across Panchkula.
           </p>
           <div className="flex flex-wrap gap-3">
             <Link href="/menu" className={pill.pink}>

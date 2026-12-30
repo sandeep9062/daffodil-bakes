@@ -13,7 +13,7 @@ export function BestSellers() {
       <div className="flex flex-col items-start justify-between gap-6 md:flex-row md:items-end">
         <SectionHeading
           align="left"
-          eyebrow="Loved by Bengaluru"
+          eyebrow="Loved by Panchkula"
           title="Our best sellers"
           description="The bakes our regulars come back for, week after week."
         />

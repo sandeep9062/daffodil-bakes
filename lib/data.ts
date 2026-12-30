@@ -466,7 +466,7 @@ export const reviews = [
     name: "Rohan Mehta",
     location: "Koramangala",
     rating: 5,
-    text: "Best croissant in Bengaluru, full stop. I’ve been coming every Saturday for two years and it has never once been anything less than perfect.",
+    text: "Best croissant in Panchkula, full stop. I’ve been coming every Saturday for two years and it has never once been anything less than perfect.",
     tone: "strawberry" as Tone,
   },
   {

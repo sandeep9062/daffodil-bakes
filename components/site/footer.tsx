@@ -78,7 +78,7 @@ export function Footer() {
         <div className="border-t border-cream/15">
           <div className="mx-auto flex max-w-7xl flex-col items-center justify-between gap-2 px-4 py-6 text-sm text-cream/70 md:flex-row md:px-8">
             <p>© 2026 Daffodil Bakery. All rights reserved.</p>
-            <p>FSSAI Lic. No. 11223344556677 · Made fresh in Bengaluru</p>
+            <p>FSSAI Lic. No. 11223344556677 · Made fresh in Panchkula</p>
           </div>
         </div>
       </div>

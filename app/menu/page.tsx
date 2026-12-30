@@ -4,7 +4,7 @@ import { categories, type CategoryId } from '@/lib/data'
 
 export const metadata: Metadata = {
   title: 'Menu',
-  description: 'Browse cakes, cupcakes, breads, pastries, cookies and donuts from Daffodil Bakery, Bengaluru.',
+  description: 'Browse cakes, cupcakes, breads, pastries, cookies and donuts from Daffodil Bakery, Panchkula.',
 }
 
 export default async function MenuPage({
